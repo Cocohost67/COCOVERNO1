@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cocovernomc | Tienda</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ background:#090d16;
+ color:white;
+ font-family:Arial,sans-serif;
+}
+header{
+ background:#111827;
+ padding:22px;
+ text-align:center;
+ border-bottom:1px solid #263247;
+}
+header h1{color:#a78bfa;margin:0}
+header p{color:#9ca3af}
+.hero{
+ text-align:center;
+ padding:45px 18px;
+ background:linear-gradient(140deg,#20133e,#101b32);
+}
+.hero h2{font-size:30px}
+.hero span{color:#a78bfa}
+.hero p{color:#cbd5e1}
+.container{padding:20px;max-width:850px;margin:auto}
+h2{text-align:center}
+.products{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+ gap:16px;
+}
+.card{
+ background:#151e2d;
+ border:1px solid #303c52;
+ border-radius:15px;
+ padding:22px;
+ text-align:center;
+}
+.icon{font-size:42px}
+.price{font-size:27px;color:#a78bfa;font-weight:bold}
+button{
+ background:#8b5cf6;
+ border:0;
+ border-radius:9px;
+ color:white;
+ padding:13px 20px;
+ font-weight:bold;
+ width:100%;
+ font-size:15px;
+}
+button:active{background:#6d42c9}
+.info{
+ background:#151e2d;
+ padding:22px;
+ border-radius:15px;
+ margin-top:25px;
+ text-align:center;
+}
+footer{
+ text-align:center;
+ padding:25px;
+ color:#8792a5;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>☠ COCOVERNOMC</h1>
+<p>TIENDA OFICIAL DEL SERVIDOR</p>
+</header>
+
+<section class="hero">
+<h2>BIENVENIDO A <span>COCOVERNOMC</span></h2>
+<p>¡Equípate y domina el mundo!</p>
+<p>TIENDA DE KITS PARA MINECRAFT BEDROCK</p>
+</section>
+
+<div class="container">
+<h2>⚔️ NUESTROS KITS</h2>
+
+<div class="products">
+
+<div class="card">
+<div class="icon">⚔️</div>
+<h3>KIT GUERRERO</h3>
+<p>Equipo básico para sobrevivir.</p>
+<div class="price">$1.00 USD</div>
+<button onclick="comprar('KIT GUERRERO')">COMPRAR</button>
+</div>
+
+<div class="card">
+<div class="icon">💎</div>
+<h3>KIT DIAMANTE</h3>
+<p>Equipo especial de diamante.</p>
+<div class="price">$2.50 USD</div>
+<button onclick="comprar('KIT DIAMANTE')">COMPRAR</button>
+</div>
+
+<div class="card">
+<div class="icon">🔥</div>
+<h3>KIT LEGENDARIO</h3>
+<p>Un kit especial para destacar.</p>
+<div class="price">$5.00 USD</div>
+<button onclick="comprar('KIT LEGENDARIO')">COMPRAR</button>
+</div>
+
+</div>
+
+<div class="info">
+<h2>💳 MÉTODOS DE PAGO</h2>
+<p>Próximamente anunciaremos los métodos de pago disponibles.</p>
+<p>Todos los precios están expresados en dólares USD.</p>
+</div>
+
+<div class="info">
+<h2>🎮 ¿NECESITAS AYUDA?</h2>
+<p>Contacta con la administración de Cocovernomc.</p>
+</div>
+</div>
+
+<footer>
+© 2026 COCOVERNOMC - Todos los derechos reservados.
+</footer>
+
+<script>
+function comprar(kit){
+ alert("Has seleccionado: "+kit+
+ "\nPróximamente estará disponible la compra.");
+}
+</script>
+
+</body>
+</html>
